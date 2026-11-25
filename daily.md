@@ -8,3 +8,4 @@
 - 2026-11-20 — Flip a feature flag locally (`demos/2026-11-20_version-flag.md`) +2 follow-ups
 - 2026-11-21 — Freeze a config so it can’t drift (`demos/2026-11-21_object-freeze.md`) +1 follow-up
 - 2026-11-22 — Group an array by a key (`demos/2026-11-22_array-group.md`) +2 follow-ups
+- 2026-11-25 — Memoize an expensive call (`demos/2026-11-25_memoize.md`) +1 follow-up
