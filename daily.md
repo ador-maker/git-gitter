@@ -10,3 +10,4 @@
 - 2026-11-22 — Group an array by a key (`demos/2026-11-22_array-group.md`) +2 follow-ups
 - 2026-11-25 — Memoize an expensive call (`demos/2026-11-25_memoize.md`) +1 follow-up
 - 2026-11-30 — Flip a feature flag locally (`demos/2026-11-30_version-flag.md`) +1 follow-up
+- 2026-12-05 — Memoize an expensive call (`demos/2026-12-05_memoize.md`) +2 follow-ups
