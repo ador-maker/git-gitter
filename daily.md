@@ -14,3 +14,4 @@
 - 2026-12-08 — Add jitter to backoff (`demos/2026-12-08_retry-jitter.md`) +2 follow-ups
 - 2026-12-09 — Wait for all, keep the failures (`demos/2026-12-09_promise-all-settled.md`) +1 follow-up
 - 2026-12-10 — Flip a feature flag locally (`demos/2026-12-10_version-flag.md`) +1 follow-up
+- 2026-12-13 — Debounce a search box (`demos/2026-12-13_debounce.md`) +2 follow-ups
